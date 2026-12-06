@@ -240,13 +240,12 @@
   }
 
   function ease(x) { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); }
-  // 大粒 → 虹 → ラメ を順にめぐる。切り替わりは2秒かけて重ねる。
+  // 大粒 → 虹 → ラメ を順にめぐる。前の材質が消えきってから次を出す（2種類を重ねると別物に見える）。
+  var FADE = 1; // 出る・消えるにかける秒数
   function weights(t) {
     var third = CYCLE / 3, p = ((t % CYCLE) + CYCLE) % CYCLE, out = [0, 0, 0];
-    for (var i = 0; i < 3; i++) {
-      var local = ((p - i * third) % CYCLE + CYCLE) % CYCLE;
-      out[i] = local < third ? ease(local / 2) : ease(1 - (local - third) / 2);
-    }
+    var i = Math.min(2, Math.floor(p / third)), local = p - i * third;
+    out[i] = Math.min(ease(local / FADE), ease((third - local) / FADE));
     return out;
   }
 

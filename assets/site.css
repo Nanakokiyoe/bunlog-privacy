@@ -383,7 +383,7 @@ img.sticker.shined { visibility: hidden; }
   color: var(--note-ink);
   padding: var(--u);
   box-shadow: 0 10px 18px -8px var(--shadow), 0 1px 0 rgba(91, 69, 48, 0.08);
-  border-radius: 2px 2px 14px 2px / 2px 2px 34px 2px;
+  border-radius: 2px;
 }
 .stickies li:nth-child(1) { background: var(--note-pink); }
 .stickies li:nth-child(2) { background: var(--note-cream); margin-top: var(--u); }
