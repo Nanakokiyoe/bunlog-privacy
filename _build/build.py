@@ -15,6 +15,7 @@ HERE = Path(__file__).parent
 OUT = HERE.parent
 sys.path.insert(0, str(HERE))
 from pages import CAPTIONS, GUIDES, LANGS, PAGES, SHOTS  # noqa: E402
+import policy  # noqa: E402
 
 BASE = "https://bunlog.think-pink.net"
 APP_ID = "6807839165"
@@ -56,7 +57,7 @@ def rich(s, lang):
         if dest.startswith("guide:"):
             href = url(lang, f"/guide/{dest[6:]}/")
         else:
-            href = {"top": url(lang, "/"), "guides": url(lang, "/guide/"), "privacy": "/privacy-policy/"}[dest]
+            href = {"top": url(lang, "/"), "guides": url(lang, "/guide/"), "privacy": url(lang, "/privacy-policy/")}[dest]
         return f'<a href="{href}">{text}</a>'
 
     s = re.sub(r"\[([^\]]+)\]\(([a-z:\-]+)\)", link, s)
@@ -159,11 +160,6 @@ def header(lang, C, current=""):
 """
 
 
-def privacy_label(lang, C, label):
-    note = C.get("privacy_note", "").strip()
-    return esc(label) + (" " + esc(note) if note and lang != "ja" else "")
-
-
 def footer(lang, C, path):
     langs = "\n".join(
         f'    <a href="{url(l, path)}" lang="{LANGS[l]["html"]}" hreflang="{LANGS[l]["html"]}"'
@@ -173,7 +169,7 @@ def footer(lang, C, path):
   <a href="{url(lang, '/')}" aria-label="bunlog"><img class="mascot" src="/assets/img/mascot.webp" alt="" width="62" height="62" loading="lazy"></a>
   <nav>
     <a href="{url(lang, '/guide/')}">{esc(C['foot_guide'])}</a>
-    <a href="/privacy-policy/">{privacy_label(lang, C, C['foot_privacy'])}</a>
+    <a href="{url(lang, '/privacy-policy/')}">{esc(C['foot_privacy'])}</a>
     <a href="https://www.instagram.com/thinkpink_stationery/" rel="noopener">Instagram</a>
   </nav>
 {switch}  <p>© 2026 Think Pink (Japan). All rights reserved.</p>
@@ -322,7 +318,7 @@ def top_page(lang, C, T, G):
 
 <section class="support" id="support" data-reveal>
   <dl class="facts">
-    <div><dt>{e('fact_policy')}</dt><dd><a href="/privacy-policy/">{privacy_label(lang, C, T['fact_privacy'])}</a></dd></div>
+    <div><dt>{e('fact_policy')}</dt><dd><a href="{url(lang, '/privacy-policy/')}">{esc(T['fact_privacy'])}</a></dd></div>
     <div><dt>{e('fact_env')}</dt><dd>{e('fact_env_v')}</dd></div>
     <div><dt>{e('fact_lang')}</dt><dd>{e('fact_lang_v')}</dd></div>
   </dl>
@@ -403,10 +399,48 @@ def guide_page(lang, C, G, i, slug):
 """ + footer(lang, C, path)
 
 
+def policy_page(lang, C):
+    """日本語は原文（policy/ja.html）をそのまま組む。ほかの言語は agy の訳をそのまま組む。"""
+    P = policy.load(lang)
+    secs = policy.source() if lang == "ja" else [P[str(i)] for i in range(len(policy.source()))]
+    h1, intro = secs[0].split("</h1>", 1)
+    h1 += "</h1>"
+    name = re.sub(r"<[^>]+>", "", h1).strip()
+    title = "プライバシーポリシー | bunlog" if lang == "ja" else f"{name}{SEP[lang]}bunlog"
+    notice = ""
+    if lang != "ja":
+        n = re.sub(r"\[([^\]]+)\]\(ja\)", r'<a href="/privacy-policy/" lang="ja" hreflang="ja">\1</a>', html.escape(P["notice"], quote=False))
+        notice = f'<p class="notice">{n}</p>\n'
+    heads = [re.sub(r"<[^>]+>", "", x.split("</h2>")[0]).strip() for x in secs[1:12]]
+    toc_rows = "\n".join(f'    <li><a href="#s{i + 1}">{t}</a></li>' for i, t in enumerate(heads))
+    body = "\n\n".join(x.replace("<h2>", f'<h2 id="s{i + 1}">', 1) for i, x in enumerate(secs[1:12]))
+    path = "/privacy-policy/"
+    return head(lang, C, title, P["desc"], path, og_type="article") + header(lang, C) + f"""<main class="guide policy">
+<nav class="crumbs"><a href="{url(lang, '/')}">bunlog</a></nav>
+<article class="sheet tape-pink">
+{h1}
+{notice}{intro.strip()}
+
+<nav class="policy-toc" aria-label="{esc(P['toc_label'])}">
+  <p>{esc(P['toc_label'])}</p>
+  <ul>
+{toc_rows}
+  </ul>
+</nav>
+
+{body}
+
+{secs[12]}
+</article>
+</main>
+""" + footer(lang, C, path)
+
+
 # 文言が全ページそろった言語だけを書き出す（hreflang・言語の切り替え・sitemap も、そろった言語だけ）
 ALL = dict(LANGS)
 for _l in list(LANGS):
-    if not all((HERE / "content" / _l / f"{p}.json").exists() for p in PAGES):
+    _p = policy.load(_l)
+    if not all((HERE / "content" / _l / f"{p}.json").exists() for p in PAGES) or _p is None or policy.problems(_l, _p):
         print("skip", _l, "（文言がそろっていない）")
         del LANGS[_l]
 if XDEFAULT not in LANGS:
@@ -426,7 +460,8 @@ for lang in LANGS:
 {toc(lang, G)}
 </main>
 """ + footer(lang, C, "/guide/"))
-    paths += [url(lang, p) for p in ["/", "/guide/"] + [f"/guide/{s}/" for s in GUIDES]]
+    write(lang, "/privacy-policy/", policy_page(lang, C))
+    paths += [url(lang, p) for p in ["/", "/guide/"] + [f"/guide/{s}/" for s in GUIDES] + ["/privacy-policy/"]]
     if lang == "ja":  # 404 は GitHub Pages が1枚しか使わないので日本語だけ
         (OUT / "404.html").write_text(
             head(lang, C, C["nf_title"], C["nf_h1"], "/404.html", index=False)
@@ -441,7 +476,7 @@ for lang in LANGS:
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 for p in paths:
     sm += f"  <url><loc>{BASE}{p}</loc><lastmod>{TODAY}</lastmod></url>\n"
-sm += f"  <url><loc>{BASE}/privacy-policy/</loc></url>\n</urlset>\n"
+sm += "</urlset>\n"
 (OUT / "sitemap.xml").write_text(sm, encoding="utf-8")
 (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
-print("ok", len(paths) + 1, "urls")
+print("ok", len(paths), "urls")

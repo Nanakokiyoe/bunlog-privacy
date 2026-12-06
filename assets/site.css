@@ -475,6 +475,17 @@ img.sticker.shined { visibility: hidden; }
 .guide ul li::marker { color: var(--accent); }
 .guide li > ul { margin: 0; }
 
+/* プライバシーポリシー: 長い文書なので、1行を短くし、飾りと動きは付けない */
+.policy .sheet { width: calc(26 * var(--u)); margin-left: calc(5 * var(--u)); }
+.policy h1 { margin-bottom: var(--u); }
+.policy .sheet h2 { scroll-margin-top: var(--u); }
+.policy strong { color: var(--accent-deep); }
+.policy a { overflow-wrap: anywhere; }
+.policy .notice { font-size: var(--fs-s); color: var(--ink-soft); padding-left: var(--u); box-shadow: inset 3px 0 0 var(--tape-pink); }
+.policy-toc { margin-bottom: var(--u); font-size: var(--fs-s); }
+.policy-toc p { margin: 0; font-family: var(--head); font-weight: 700; color: var(--ink-soft); }
+.policy-toc ul { list-style: none; padding: 0; margin: 0; }
+
 .steps { list-style: none; counter-reset: step; padding: 0; }
 .steps > li { counter-increment: step; position: relative; padding: 0 0 var(--u) calc(2 * var(--u)); }
 .steps > li:last-child { padding-bottom: 0; }
@@ -597,6 +608,7 @@ td.yes { color: var(--accent); font-weight: 700; }
   .facts { grid-template-columns: 100%; }
 
   .guide .sheet { width: 100%; margin-left: 0; padding: calc(2 * var(--u)) var(--u); }
+  .policy .sheet { width: 100%; margin-left: 0; }
   .guide-head { display: block; }
   .guide-head .num { display: block; width: calc(2 * var(--u)); height: var(--u); line-height: var(--u); font-size: var(--fs-s); margin-bottom: var(--u); }
   .shots { --lead: 1 !important; margin: 0 calc(-1 * var(--u)) var(--u); grid-auto-columns: calc(7 * var(--u)); }
