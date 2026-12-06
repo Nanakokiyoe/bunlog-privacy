@@ -1,0 +1,28 @@
+{
+ "title": "Add your first item",
+ "summary": "See how to log your first stationery item, from adding a photo to adjusting its sticker.",
+ "steps": [
+  "Open **Items** on the home screen and tap **+** in the top right.",
+  "In **Photos**, take a photo or choose one from your photo library. You can also add an item without a photo.",
+  "Choose a type in **Category**. That's the only required field.",
+  "Tap **Save**."
+ ],
+ "h2_fields": "Fields you can add later",
+ "fields": [
+  "**Name**: The item's name.",
+  "**Colors**: Tap **Extract from photo** to see color suggestions from your photo, and check the ones you want to keep. For items like ink where the color it writes differs from how it looks, use **Add manually**.",
+  "**Collection**: Choose from **Owned**, **Wish**, or **Archive**.",
+  "**Purchases**: Tap **Add Purchase Details** to record one purchase date and amount along with the item.",
+  "**Tags**: Custom labels up to 24 characters long, such as everyday use or gifts.",
+  "**Details**: Shows the brand or maker along with fields that fit the category, like tip size for pens or width for washi tape.",
+  "**Notes**: A space for any notes you want to write."
+ ],
+ "p_edit": "To make changes after saving, open the item and choose **Edit** from the menu in the top right.",
+ "h2_sticker": "About stickers",
+ "p_sticker": "Items saved with a photo become stickers with the background cut out. Up to 20 of your **Owned** items appear in the sticker case on the home screen. You can change the sticker shape (**Cutout**, **Stamp**, **Rounded**, or **Oval**) and the white border thickness from **Adjust sticker** on the edit screen.",
+ "h2_limit": "How many items you can add",
+ "p_limit": "For free, you can add up to 15 items per day across **Owned**, **Wish**, and **Archive** combined. With [bunlog Pro](guide:pro), there's no limit.",
+ "cap_items": "The **Items** list. Tap **+** in the top right to start.",
+ "cap_item-form": "The add item screen",
+ "cap_item-detail": "Details for a saved item"
+}

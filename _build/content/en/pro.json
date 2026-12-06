@@ -1,0 +1,33 @@
+{
+ "title": "Free & bunlog Pro",
+ "summary": "See what's free, what comes with bunlog Pro, and how to subscribe or cancel.",
+ "p_intro": "bunlog is free to use. bunlog Pro is a yearly subscription that adds extra features.",
+ "th_free": "Free",
+ "th_pro": "Pro",
+ "rows": [
+  "Adding items",
+  "Favorites and favorites filter",
+  "Favorite sticker effects (Hologram, Capsule, Glitter)",
+  "Sticker case background (your own photo)",
+  "My Themes (up to 5 from 1 color you choose)"
+ ],
+ "td_free_limit": "Up to 15 per day",
+ "td_pro_limit": "Unlimited",
+ "p_free": "You can keep using **Wish**, **Deco**, **Purchase history**, and **Money** for free. Adding items from **Share**, finding items by color, iCloud sync, and the preset themes are all free too.",
+ "h2_price": "Pricing",
+ "price": [
+  "500 yen per year on the Japanese App Store (prices and currencies vary in other countries).",
+  "If it's your first time, the first 2 weeks are free. Cancel during those 2 weeks and you won't be charged.",
+  "Family Sharing is not supported."
+ ],
+ "h2_manage": "Subscribing and canceling",
+ "manage": [
+  "To subscribe, open **Account** and tap **bunlog Pro**.",
+  "To cancel or check your renewal, tap **Manage Subscription** on the same screen.",
+  "If you switch devices or reinstall the app, you can get Pro back using **Restore Purchases** on the purchase screen."
+ ],
+ "p_after": "Even if you cancel Pro, the favorites you marked and the background photo you picked won't be deleted. You just won't be able to use them, and everything goes right back to normal if you subscribe again.",
+ "cap_pro": "The **bunlog Pro** screen",
+ "cap_account": "Subscribe from **Account**",
+ "cap_home": "Favorite stickers sparkle in the **Sticker case**"
+}

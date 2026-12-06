@@ -1,0 +1,29 @@
+{
+ "title": "Owned, Wish, and Archive",
+ "summary": "Sort your stationery into what you own, what you wish for, and what you've finished.",
+ "th_state": "Status",
+ "th_what": "What goes here",
+ "td": [
+  "Things you currently have",
+  "Things you want or plan to buy",
+  "Things you've used up or let go of"
+ ],
+ "h2_switch": "How to switch statuses",
+ "switch": [
+  "Tap **Owned**, **Wish**, or **Archive** at the top of **Items** to switch lists, or swipe left or right.",
+  "When you tap + to add an item, the status of the list you have open is selected automatically—so if you're viewing **Wish**, it gets added as **Wish**.",
+  "To change an item's status later, open it and tap the label to the right of its name (like **Owned**)."
+ ],
+ "h2_wish": "Using Wish as a shopping list",
+ "p_wish": "For **Wish** items, you can enter a rough price as **Planned**. Once you buy it, switch it to **Purchased**—it moves to **Owned** and stays recorded as bought that day. See [Purchase history and spending](guide:purchases) for how to enter amounts.",
+ "p_share": "When you spot something on a shop's website, you can add it to **Wish** via **Share** (see [Adding via Share](guide:share-sheet)).",
+ "h2_archive": "What happens when you move items to Archive",
+ "archive": [
+  "It won't show up in the **Sticker case** on the home screen (only **Owned** items appear there).",
+  "Your photos and purchase history stay as they are, and it remains included in your **Money** totals.",
+  "Records of using it in a **Deco** won't disappear either."
+ ],
+ "cap_items": "Owned items list",
+ "cap_items-wish": "Wish items list",
+ "cap_item-detail": "Item details: tap Owned to the right of the name to change status"
+}

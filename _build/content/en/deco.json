@@ -1,0 +1,25 @@
+{
+ "title": "Log your decos",
+ "summary": "Save photos of your decos along with the items you used. You can pin items on the photo and find them later.",
+ "p_intro": "A deco is anything you've decorated with stationery, like a planner or notebook page or a card.",
+ "steps": [
+  "Open **Deco** on the main screen and tap the **Add** button.",
+  "Choose your photos. You can add more than one.",
+  "Enter the **Date**. You can still save without adding a **Title**.",
+  "Tap **Choose items** and pick the items you used.",
+  "Tap **Save**."
+ ],
+ "h2_pins": "Item Pins",
+ "p_pins": "Open **Edit Item Pins** to place pins on your photo. Tap the photo to add a pin, and tap a pin to remove it. The pin numbers match the order in **Items used**.",
+ "h2_crop": "Cropping your photos",
+ "p_crop": "Tap a photo on the edit screen to crop it to its original ratio, a square, or any ratio you like. The original photo stays saved, so you can change the crop later.",
+ "h2_find": "Finding decos later",
+ "find": [
+  "Open any item to see the decos you used it in.",
+  "In **Deco**, you can sort the list by **Date** or **Title**, and filter by **Items used** or their **Category**."
+ ],
+ "cap_deco": "Your **Deco** list",
+ "cap_deco-form": "Screen for adding a deco",
+ "cap_deco-pins": "The **Edit Item Pins** screen",
+ "cap_deco-detail": "Deco details with pins and **Items used**"
+}

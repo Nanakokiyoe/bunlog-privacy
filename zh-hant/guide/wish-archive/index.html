@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>物品三種狀態的區分方式｜bunlog 使用指南</title>
+<meta name="description" content="一次看懂 Owned、Wish 與 Archive 怎麼區分，包含切換狀態和當成購物清單的用法。">
+<link rel="canonical" href="https://bunlog.think-pink.net/zh-hant/guide/wish-archive/">
+<link rel="alternate" hreflang="ja" href="https://bunlog.think-pink.net/guide/wish-archive/">
+<link rel="alternate" hreflang="en" href="https://bunlog.think-pink.net/en/guide/wish-archive/">
+<link rel="alternate" hreflang="ko" href="https://bunlog.think-pink.net/ko/guide/wish-archive/">
+<link rel="alternate" hreflang="zh-Hans" href="https://bunlog.think-pink.net/zh-hans/guide/wish-archive/">
+<link rel="alternate" hreflang="zh-Hant" href="https://bunlog.think-pink.net/zh-hant/guide/wish-archive/">
+<link rel="alternate" hreflang="x-default" href="https://bunlog.think-pink.net/en/guide/wish-archive/">
+<meta name="apple-itunes-app" content="app-id=6807839165">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f9f4ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#29211f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bunlog">
+<meta property="og:title" content="物品三種狀態的區分方式｜bunlog 使用指南">
+<meta property="og:description" content="一次看懂 Owned、Wish 與 Archive 怎麼區分，包含切換狀態和當成購物清單的用法。">
+<meta property="og:url" content="https://bunlog.think-pink.net/zh-hant/guide/wish-archive/">
+<meta property="og:image" content="https://bunlog.think-pink.net/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="bunlog 標誌">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="物品三種狀態的區分方式｜bunlog 使用指南">
+<meta name="twitter:description" content="一次看懂 Owned、Wish 與 Archive 怎麼區分，包含切換狀態和當成購物清單的用法。">
+<meta name="twitter:image" content="https://bunlog.think-pink.net/assets/img/og.jpg">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bunlog","item":"https://bunlog.think-pink.net/zh-hant/"},{"@type":"ListItem","position":2,"name":"使用指南","item":"https://bunlog.think-pink.net/zh-hant/guide/"},{"@type":"ListItem","position":3,"name":"物品三種狀態的區分方式","item":"https://bunlog.think-pink.net/zh-hant/guide/wish-archive/"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="site-header">
+  <a class="brand" href="/zh-hant/" aria-label="bunlog"><img src="/assets/img/mascot.webp" alt="" width="40" height="40"><span>bunlog</span></a>
+  <nav class="site-nav">
+    <a href="/zh-hant/guide/" aria-current="page">使用指南</a>
+    <a class="pill" href="https://apps.apple.com/app/id6807839165">App Store</a>
+  </nav>
+</header>
+<main class="guide">
+<nav class="crumbs"><a href="/zh-hant/">bunlog</a> ／ <a href="/zh-hant/guide/">使用指南</a></nav>
+<article class="sheet tape-sage">
+<div class="guide-head"><span class="num" aria-hidden="true">03</span><h1>物品三種狀態的區分方式</h1></div>
+<p class="lead">一次看懂 <b>Owned</b>、<b>Wish</b> 與 <b>Archive</b> 怎麼區分，包含切換狀態和當成購物清單的用法。</p>
+<div class="shots" style="--lead:5" tabindex="0" role="group" aria-label="畫面截圖">
+  <figure class="phone tape-pink"><span class="screen" data-wait="畫面截圖準備中"><img src="/assets/guide/zh-hant/items.webp" alt="顯示 Owned 物品的清單畫面" width="780" height="1696" loading="lazy" decoding="async" onerror="if(this.dataset.f){this.closest('figure').classList.add('todo')}else{this.dataset.f=1;this.src='/assets/guide/items.webp'}"></span><figcaption>顯示 Owned 物品的清單畫面</figcaption></figure>
+  <figure class="phone tape-cream"><span class="screen" data-wait="畫面截圖準備中"><img src="/assets/guide/zh-hant/items-wish.webp" alt="顯示 Wish 物品的清單畫面" width="780" height="1696" loading="lazy" decoding="async" onerror="if(this.dataset.f){this.closest('figure').classList.add('todo')}else{this.dataset.f=1;this.src='/assets/guide/items-wish.webp'}"></span><figcaption>顯示 Wish 物品的清單畫面</figcaption></figure>
+  <figure class="phone tape-sage"><span class="screen" data-wait="畫面截圖準備中"><img src="/assets/guide/zh-hant/item-detail.webp" alt="物品詳細畫面，點選名稱右邊的 Owned 可切換狀態" width="780" height="1696" loading="lazy" decoding="async" onerror="if(this.dataset.f){this.closest('figure').classList.add('todo')}else{this.dataset.f=1;this.src='/assets/guide/item-detail.webp'}"></span><figcaption>物品詳細畫面，點選名稱右邊的 Owned 可切換狀態</figcaption></figure>
+</div>
+<table>
+  <thead><tr><th scope="col">狀態</th><th scope="col">放入的物品</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Owned</th><td>目前擁有的物品</td></tr>
+    <tr><th scope="row">Wish</th><td>想要、之後打算買的物品</td></tr>
+    <tr><th scope="row">Archive</th><td>已經用完或不再保留的物品</td></tr>
+  </tbody>
+</table>
+
+<h2>切換狀態的方法</h2>
+<ul>
+  <li>點選 <b>Items</b> 上方的 <b>Owned</b>、<b>Wish</b>、<b>Archive</b> 就能切換清單，往左右滑動也可以。</li>
+  <li>點 ＋ 新增物品時，預設會選好目前開啟的清單狀態（在 <b>Wish</b> 畫面新增就會直接變成 <b>Wish</b>）。</li>
+  <li>想更改狀態時，只要打開物品頁面，點選名稱右邊顯示的 <b>Owned</b> 等標示即可。</li>
+</ul>
+
+<h2>把 Wish 當作購物清單使用</h2>
+<p><b>Wish</b> 中的物品可以先輸入大概的金額作為<b>預計購買</b>。買到之後切換成<b>已購買</b>，物品就會移到 <b>Owned</b>，並留下當天購買的紀錄。金額的輸入方法可以參考<a href="/zh-hant/guide/purchases/">購買紀錄與支出</a>。</p>
+<p>在店家網站上找到的商品，也能從<b>分享</b>加入 <b>Wish</b>（參考<a href="/zh-hant/guide/share-sheet/">透過分享新增</a>）。</p>
+
+<h2>移到 Archive 之後會怎麼樣？</h2>
+<ul>
+  <li>不會再出現在首頁的<b>貼紙盒</b>裡（只有 <b>Owned</b> 的物品會顯示）。</li>
+  <li><b>照片</b>和<b>購買紀錄</b>都會完整保留，也會繼續計入 <b>Money</b> 的總金額。</li>
+  <li>在 <b>Deco</b> 用過的紀錄也不會消失。</li>
+</ul>
+</article>
+
+<section class="next">
+  <h2>其他使用指南</h2>
+  <ul class="chips">
+    <li><a href="/zh-hant/guide/first-item/">登錄第一個文具</a></li>
+    <li><a href="/zh-hant/guide/share-sheet/">邊逛網頁邊存進 bunlog</a></li>
+    <li><a href="/zh-hant/guide/purchases/">記錄購買與查看花費</a></li>
+    <li><a href="/zh-hant/guide/deco/">把每次的文具裝飾記錄下來</a></li>
+    <li><a href="/zh-hant/guide/colors/">用顏色尋找物品</a></li>
+    <li><a href="/zh-hant/guide/icloud/">iCloud 同步與資料儲存位置</a></li>
+    <li><a href="/zh-hant/guide/pro/">免費功能與 bunlog Pro</a></li>
+  </ul>
+</section>
+<div class="guide-cta"><p class="cta"><a class="button" href="https://apps.apple.com/app/id6807839165">在 App Store 下載</a><span class="cta-note">iPhone、iPad 免費</span></p></div>
+</main>
+<footer class="site-footer">
+  <a href="/zh-hant/" aria-label="bunlog"><img class="mascot" src="/assets/img/mascot.webp" alt="" width="62" height="62" loading="lazy"></a>
+  <nav>
+    <a href="/zh-hant/guide/">使用指南</a>
+    <a href="/privacy-policy/">隱私權政策 （僅提供日文版）</a>
+    <a href="https://www.instagram.com/thinkpink_stationery/" rel="noopener">Instagram</a>
+  </nav>
+  <nav class="langs" aria-label="語言">
+    <a href="/guide/wish-archive/" lang="ja" hreflang="ja">日本語</a>
+    <a href="/en/guide/wish-archive/" lang="en" hreflang="en">English</a>
+    <a href="/ko/guide/wish-archive/" lang="ko" hreflang="ko">한국어</a>
+    <a href="/zh-hans/guide/wish-archive/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+    <a href="/zh-hant/guide/wish-archive/" lang="zh-Hant" hreflang="zh-Hant" aria-current="true">繁體中文</a>
+  </nav>
+  <p>© 2026 Think Pink (Japan). All rights reserved.</p>
+</footer>
+</div>
+</body>
+</html>
