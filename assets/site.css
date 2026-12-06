@@ -197,6 +197,8 @@ h1, h2, h3 {
 }
 :lang(ja) :is(h1, h2, h3) { word-break: auto-phrase; }
 p { margin: 0 0 var(--u); text-wrap: pretty; }
+/* Safari の pretty は和文・中文で句読点の手前から早めに折り返し、右側が空く */
+:lang(ja) :is(p, li, dd), :lang(zh) :is(p, li, dd) { text-wrap: wrap; }
 ul, ol { margin: 0 0 var(--u); }
 b, strong { font-weight: 700; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
