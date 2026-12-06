@@ -15,7 +15,10 @@ HERE = Path(__file__).parent
 OUT = HERE.parent
 sys.path.insert(0, str(HERE))
 from pages import CAPTIONS, GUIDES, LANGS, PAGES, SHOTS  # noqa: E402
+import desc  # noqa: E402
 import policy  # noqa: E402
+
+DESC = {l: desc.load(l) for l in LANGS}  # 検索結果用の説明文（無いページは、ページ内の一文を使う）
 
 BASE = "https://bunlog.think-pink.net"
 APP_ID = "6807839165"
@@ -76,6 +79,12 @@ def heading(lines, em_last=False):
     return "<br>".join(spans)
 
 
+def shot_src(lang, name):
+    """その言語の画面の画像。まだ届いていなければ日本語の画像。"""
+    own = f"/assets/guide/{lang}/{name}.webp"
+    return own if lang != "ja" and (OUT / own.lstrip("/")).exists() else f"/assets/guide/{name}.webp"
+
+
 def phone(lang, name, text, tape="tape-pink", cls="", eager=False, wait=""):
     load_attr = 'fetchpriority="high"' if eager else 'loading="lazy"'
     ja_src = f"/assets/guide/{name}.webp"
@@ -127,21 +136,26 @@ def head(lang, C, title, desc, path, og_type="website", jsonld=None, index=True,
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{here}">
-<meta property="og:image" content="{BASE}/assets/img/og.jpg">
+<meta property="og:image" content="{og_image(lang)}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{esc(C['og_alt'])}">
+<meta property="og:image:alt" content="{esc(' '.join(CAPTIONS[lang]['hero'].split()))}">
 <meta property="og:locale" content="{cfg['og']}">
 {og_alt}<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
-<meta name="twitter:image" content="{BASE}/assets/img/og.jpg">
+<meta name="twitter:image" content="{og_image(lang)}">
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 {extra}{ld}</head>
 <body>
 <div class="wrap">
 """
+
+
+def og_image(lang):
+    """共有時の画像。言語ごとに1枚（_build/og.py が作る）。"""
+    return f"{BASE}/assets/img/og-{lang}.jpg"
 
 
 def store(lang):
@@ -204,7 +218,8 @@ def top_page(lang, C, T, G):
     cap = CAPTIONS[lang]
     app_ld = {
         "@context": "https://schema.org", "@type": "SoftwareApplication", "name": "bunlog",
-        "description": T["description"], "url": BASE + url(lang, "/"), "image": BASE + "/assets/img/og.jpg",
+        "description": T["description"], "url": BASE + url(lang, "/"), "image": og_image(lang),
+        "screenshot": [BASE + shot_src(lang, n) for n in ("home", "items", "deco")],
         "operatingSystem": "iOS 26, iPadOS 26", "applicationCategory": "LifestyleApplication",
         "inLanguage": ["ja", "en", "ko", "zh-Hans", "zh-Hant"], "installUrl": store(lang),
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"},
@@ -380,7 +395,7 @@ def guide_page(lang, C, G, i, slug):
     }
     others = "\n".join(f'    <li><a href="{url(lang, f"/guide/{s}/")}">{esc(G[s]["title"])}</a></li>' for s in GUIDES if s != slug)
     title = f'{D["title"]}{SEP[lang]}bunlog {C["crumb_guide"]}'
-    return head(lang, C, title, D["summary"], path, og_type="article", jsonld=[crumbs]) + header(lang, C, "guide") + f"""<main class="guide">
+    return head(lang, C, title, DESC[lang].get(slug, D["summary"]), path, og_type="article", jsonld=[crumbs]) + header(lang, C, "guide") + f"""<main class="guide">
 <nav class="crumbs"><a href="{url(lang, '/')}">bunlog</a> ／ <a href="{url(lang, '/guide/')}">{esc(C['crumb_guide'])}</a></nav>
 <article class="sheet {TAPES[i % 3]}">
 <div class="guide-head"><span class="num" aria-hidden="true">{i + 1:02d}</span><h1>{esc(D['title'])}</h1></div>
@@ -415,7 +430,7 @@ def policy_page(lang, C):
     toc_rows = "\n".join(f'    <li><a href="#s{i + 1}">{t}</a></li>' for i, t in enumerate(heads))
     body = "\n\n".join(x.replace("<h2>", f'<h2 id="s{i + 1}">', 1) for i, x in enumerate(secs[1:12]))
     path = "/privacy-policy/"
-    return head(lang, C, title, P["desc"], path, og_type="article") + header(lang, C) + f"""<main class="guide policy">
+    return head(lang, C, title, DESC[lang].get("privacy-policy", P["desc"]), path, og_type="article") + header(lang, C) + f"""<main class="guide policy">
 <nav class="crumbs"><a href="{url(lang, '/')}">bunlog</a></nav>
 <article class="sheet tape-pink">
 {h1}
@@ -454,7 +469,7 @@ for lang in LANGS:
     write(lang, "/", top_page(lang, C, T, G))
     for i, slug in enumerate(GUIDES):
         write(lang, f"/guide/{slug}/", guide_page(lang, C, G, i, slug))
-    write(lang, "/guide/", head(lang, C, C["index_title"], C["index_desc"], "/guide/") + header(lang, C, "guide") + f"""<main class="guide guide-index">
+    write(lang, "/guide/", head(lang, C, C["index_title"], DESC[lang].get("index", C["index_desc"]), "/guide/") + header(lang, C, "guide") + f"""<main class="guide guide-index">
 <h1>{esc(C['index_h1'])}</h1>
 <p class="lead">{esc(C['index_lead'])}</p>
 {toc(lang, G)}

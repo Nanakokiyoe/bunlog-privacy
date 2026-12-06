@@ -16,3 +16,8 @@ HTML は `python3 _build/build.py` で書き出す（テンプレートは build
 - ほかの言語は `python3 _build/policy.py run <言語>` で agy に節ごとに訳させ、戻りを `_build/policy/<言語>.txt` にそのまま置く。
 - `python3 _build/policy.py check` で、節の数、タグの並び、条の番号、事業者名・メールアドレス・日付などを原文と突き合わせる。通らない言語は書き出されない。
 - 訳は母語話者と法務の確認を受けていない。各言語版の冒頭に「日本語版が優先する」旨の一文を置いている。
+
+## 検索結果用の説明文と、共有時の画像
+
+- 説明文（meta description）は、ページ内の文とは別に `python3 _build/desc.py run <言語>` で agy に書かせる（戻りは `_build/desc/<言語>.txt`）。長さの目安は `desc.py` の `LEN`。無いページは、ページ内の一文を使う。
+- 共有時の画像は `python3 _build/og.py` で言語ごとに作る（`assets/img/og-<言語>.jpg`、1200×630）。大見出しや画面の画像を変えたら作り直す。古い `assets/img/og.jpg` はどのページからも指していない。
