@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>아이템 상태 3가지 나눠 쓰기 | bunlog 사용 가이드</title>
+<meta name="description" content="bunlog의 Items에서 Owned, Wish, Archive 상태를 나눠 쓰고 바꾸는 방법이에요. Wish 구매 완료 처리와 Archive 이동 후 남는 기록까지 알려드려요.">
+<link rel="canonical" href="https://bunlog.think-pink.net/ko/guide/wish-archive/">
+<link rel="alternate" hreflang="ja" href="https://bunlog.think-pink.net/guide/wish-archive/">
+<link rel="alternate" hreflang="en" href="https://bunlog.think-pink.net/en/guide/wish-archive/">
+<link rel="alternate" hreflang="ko" href="https://bunlog.think-pink.net/ko/guide/wish-archive/">
+<link rel="alternate" hreflang="zh-Hans" href="https://bunlog.think-pink.net/zh-hans/guide/wish-archive/">
+<link rel="alternate" hreflang="zh-Hant" href="https://bunlog.think-pink.net/zh-hant/guide/wish-archive/">
+<link rel="alternate" hreflang="x-default" href="https://bunlog.think-pink.net/en/guide/wish-archive/">
+<meta name="apple-itunes-app" content="app-id=6807839165">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f9f4ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#29211f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bunlog">
+<meta property="og:title" content="아이템 상태 3가지 나눠 쓰기 | bunlog 사용 가이드">
+<meta property="og:description" content="bunlog의 Items에서 Owned, Wish, Archive 상태를 나눠 쓰고 바꾸는 방법이에요. Wish 구매 완료 처리와 Archive 이동 후 남는 기록까지 알려드려요.">
+<meta property="og:url" content="https://bunlog.think-pink.net/ko/guide/wish-archive/">
+<meta property="og:image" content="https://bunlog.think-pink.net/assets/img/og-ko.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="나만의 문구를 스마트폰에 담아 다니자♪">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="아이템 상태 3가지 나눠 쓰기 | bunlog 사용 가이드">
+<meta name="twitter:description" content="bunlog의 Items에서 Owned, Wish, Archive 상태를 나눠 쓰고 바꾸는 방법이에요. Wish 구매 완료 처리와 Archive 이동 후 남는 기록까지 알려드려요.">
+<meta name="twitter:image" content="https://bunlog.think-pink.net/assets/img/og-ko.jpg">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bunlog","item":"https://bunlog.think-pink.net/ko/"},{"@type":"ListItem","position":2,"name":"사용 가이드","item":"https://bunlog.think-pink.net/ko/guide/"},{"@type":"ListItem","position":3,"name":"아이템 상태 3가지 나눠 쓰기","item":"https://bunlog.think-pink.net/ko/guide/wish-archive/"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="site-header">
+  <a class="brand" href="/ko/" aria-label="bunlog"><img src="/assets/img/mascot.webp" alt="" width="40" height="40"><span>bunlog</span></a>
+  <nav class="site-nav">
+    <a href="/ko/guide/" aria-current="page">가이드</a>
+    <a class="pill" href="https://apps.apple.com/app/id6807839165">App Store</a>
+  </nav>
+</header>
+<main class="guide">
+<nav class="crumbs"><a href="/ko/">bunlog</a> ／ <a href="/ko/guide/">사용 가이드</a></nav>
+<article class="sheet tape-sage">
+<div class="guide-head"><span class="num" aria-hidden="true">03</span><h1>아이템 상태 3가지 나눠 쓰기</h1></div>
+<p class="lead"><b>Owned</b>, <b>Wish</b>, <b>Archive</b> 세 가지 상태를 나눠 쓰고 바꾸는 방법이에요.</p>
+<div class="shots" style="--lead:5" tabindex="0" role="group" aria-label="스크린샷">
+  <figure class="phone tape-pink"><span class="screen" data-wait="화면 준비 중"><img src="/assets/guide/ko/items.webp" alt="지금 가진 문구를 모은 Owned 목록" width="780" height="1696" loading="lazy" decoding="async" onerror="if(this.dataset.f){this.closest('figure').classList.add('todo')}else{this.dataset.f=1;this.src='/assets/guide/items.webp'}"></span><figcaption>지금 가진 문구를 모은 <b>Owned</b> 목록</figcaption></figure>
+  <figure class="phone tape-cream"><span class="screen" data-wait="화면 준비 중"><img src="/assets/guide/ko/items-wish.webp" alt="사고 싶은 문구를 모은 Wish 목록" width="780" height="1696" loading="lazy" decoding="async" onerror="if(this.dataset.f){this.closest('figure').classList.add('todo')}else{this.dataset.f=1;this.src='/assets/guide/items-wish.webp'}"></span><figcaption>사고 싶은 문구를 모은 <b>Wish</b> 목록</figcaption></figure>
+  <figure class="phone tape-sage"><span class="screen" data-wait="화면 준비 중"><img src="/assets/guide/ko/item-detail.webp" alt="이름 옆 Owned로 상태를 바꾸는 상세 화면" width="780" height="1696" loading="lazy" decoding="async" onerror="if(this.dataset.f){this.closest('figure').classList.add('todo')}else{this.dataset.f=1;this.src='/assets/guide/item-detail.webp'}"></span><figcaption>이름 옆 <b>Owned</b>로 상태를 바꾸는 상세 화면</figcaption></figure>
+</div>
+<table>
+  <thead><tr><th scope="col">상태</th><th scope="col">담을 문구</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Owned</th><td>지금 가지고 있는 문구</td></tr>
+    <tr><th scope="row">Wish</th><td>갖고 싶은 문구, 앞으로 살 문구</td></tr>
+    <tr><th scope="row">Archive</th><td>다 쓴 문구, 정리해 보낸 문구</td></tr>
+  </tbody>
+</table>
+
+<h2>상태 전환하는 법</h2>
+<ul>
+  <li><b>Items</b> 위쪽에 있는 <b>Owned</b>, <b>Wish</b>, <b>Archive</b>를 누르면 목록이 전환돼요. 화면을 옆으로 스와이프해도 똑같이 바뀌어요.</li>
+  <li>+ 버튼으로 등록할 때는 지금 열어 둔 목록의 상태가 처음부터 선택돼 있어요(<b>Wish</b>를 보며 등록하면 그대로 <b>Wish</b>가 돼요).</li>
+  <li>상태를 바꾸려면 아이템을 연 다음, 이름 오른쪽에 있는 <b>Owned</b> 같은 표시를 눌러 주세요.</li>
+</ul>
+
+<h2>Wish를 쇼핑 리스트로 활용하기</h2>
+<p><b>Wish</b> 아이템에는 대략적인 금액을 <b>구매 예정</b>으로 미리 적어 둘 수 있어요. 실제로 산 뒤에 <b>구매 완료</b>로 바꾸면 <b>Owned</b>로 옮겨지면서 그날 산 문구로 기록돼요. 금액을 입력하는 방법은 <a href="/ko/guide/purchases/">구매 내역과 지출</a> 가이드에서 확인할 수 있어요.</p>
+<p>문구점 사이트에서 발견한 문구는 <b>공유</b>로 바로 <b>Wish</b>에 추가할 수 있어요(<a href="/ko/guide/share-sheet/">공유로 등록하기</a>).</p>
+
+<h2>Archive로 옮기면 어떻게 될까?</h2>
+<ul>
+  <li>첫 화면의 스티커 케이스에는 더 이상 나오지 않아요(나오는 것은 <b>Owned</b>뿐이에요).</li>
+  <li>사진도 구매 내역도 그대로 남아요. <b>Money</b>의 합계에도 계속 포함돼요.</li>
+  <li><b>Deco</b>에서 사용한 기록도 사라지지 않아요.</li>
+</ul>
+</article>
+
+<section class="next">
+  <h2>다른 가이드</h2>
+  <ul class="chips">
+    <li><a href="/ko/guide/first-item/">첫 문구 하나 등록해 보기</a></li>
+    <li><a href="/ko/guide/share-sheet/">공유로 바로 아이템 추가하기</a></li>
+    <li><a href="/ko/guide/purchases/">구매 기록과 지출 보기</a></li>
+    <li><a href="/ko/guide/deco/">Deco에 꾸민 기록 남기기</a></li>
+    <li><a href="/ko/guide/colors/">등록한 색으로 아이템 찾기</a></li>
+    <li><a href="/ko/guide/icloud/">iCloud 동기화와 데이터</a></li>
+    <li><a href="/ko/guide/pro/">무료 기능과 bunlog Pro</a></li>
+  </ul>
+</section>
+<div class="guide-cta"><p class="cta"><a class="button" href="https://apps.apple.com/app/id6807839165">App Store에서 받기</a><span class="cta-note">iPhone / iPad 무료</span></p></div>
+</main>
+<footer class="site-footer">
+  <a href="/ko/" aria-label="bunlog"><img class="mascot" src="/assets/img/mascot.webp" alt="" width="62" height="62" loading="lazy"></a>
+  <nav>
+    <a href="/ko/guide/">사용 가이드</a>
+    <a href="/ko/privacy-policy/">개인정보 처리방침</a>
+    <a href="https://www.instagram.com/thinkpink_stationery/" rel="noopener">Instagram</a>
+  </nav>
+  <nav class="langs" aria-label="언어">
+    <a href="/guide/wish-archive/" lang="ja" hreflang="ja">日本語</a>
+    <a href="/en/guide/wish-archive/" lang="en" hreflang="en">English</a>
+    <a href="/ko/guide/wish-archive/" lang="ko" hreflang="ko" aria-current="true">한국어</a>
+    <a href="/zh-hans/guide/wish-archive/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+    <a href="/zh-hant/guide/wish-archive/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+  </nav>
+  <p>© 2026 Think Pink (Japan). All rights reserved.</p>
+</footer>
+</div>
+</body>
+</html>

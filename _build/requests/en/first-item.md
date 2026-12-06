@@ -1,0 +1,391 @@
+ツールは使わず、ファイルも読まず、この本文だけで答えてください。コマンドも実行しないでください。
+
+# 依頼: bunlog の公式サイトの文章を書く（英語（English）・ページ「first-item」）
+
+あなたは、文房具の管理アプリ bunlog の公式サイトに載せる文章を書きます。書く言語は 英語（English） です。
+ほかの言語からの翻訳ではなく、下の「事実のメモ」から、この言語で書き起こしてください（メモは日本語の箇条書きですが、材料であって原文ではありません）。
+
+## 読み手と調子
+- 読み手: 文房具や手帳、シールを集めるのが好きな人。アプリに詳しいとは限らない。
+- アプリの位置づけ: 文房具の管理アプリ。色で探す機能は、機能の1つであって主題ではない。
+- 調子の見本（オーナーが書いた、アプリの紹介画像の見出し）:
+  - 'Carry your stationery\nin your pocket ♪'
+  - 'See what you own\nand what you wish for'
+  - 'A handy shopping list\nfor stationery events!'
+  - 'Keep track of what\nyou used in each deco,'
+  - 'and even how much you\nspend on stationery!'
+  - "And there's more\nwith bunlog Pro!"
+  話しかけるようで、少し砕けていて、短い。見出しや短い文言はこの調子に寄せる。手順や説明は、同じ人が落ち着いて教えている感じで、平易に。
+- その言語の文房具好きが読んで自然な文にする。機械的な直訳調、宣伝文句、あいさつ、まとめの一文、説明のしすぎは要らない。
+
+## 守ること
+- 事実のメモにないことを書かない。数字、回数、上限、順番を変えない。
+- 英字のラベル（Owned / Wish / Archive / Items / Deco / Money / Account / Photos / Category / Name / Colors / Collection / Purchases / Tags / Details / Notes / Status / month / year）と、bunlog / bunlog Pro / App Store / Safari / iCloud / iPhone / iPad / Apple Account は、どの言語でもこの表記のまま。
+- 画面のラベルを文中に書くときは **ラベル** のように ** で囲む（英字のラベルも、用語表の語も）。それ以外の装飾や Markdown は使わない。
+- リンクは、枠の説明に書いてある [語](…) の形だけ。
+- 見出しは、それだけ読んで意味が通る形にする（読点や「〜したり、」のような、続きを待つ形で終わらない）。
+- 長さの目安は日本語の字数。ほかの言語では、同じくらいの情報量にする。
+- 個人の名前やメールアドレスを書かない。
+- アプリの名前は、どの言語でも小文字の bunlog と書く。読み方や発音を表す当て字・音訳（カタカナ、ハングル、漢字、boon-log のような綴り）は書かない。
+
+## 事実のメモ
+- 主題: はじめて文房具を1個登録する手順。
+- 手順: (1) トップ画面の Items を開き、右上の ＋ を押す (2) Photos で写真を撮るか、写真ライブラリから選ぶ。写真なしでも登録できる (3) Category で種類を選ぶ。必須なのは種類だけ (4)「保存」を押す。
+- 登録画面で、あとからでも足せる項目:
+  - Name: アイテムの名前。
+  - Colors:「写真から抽出」を押すと写真から色の候補が出る。残したい色にチェックを入れる。インクのように見た目と書いた色が違うものは「手動で追加」で入れる。
+  - Collection: Owned / Wish / Archive から選ぶ。
+  - Purchases:「購入情報を追加」で、買った日と金額を1件いっしょに記録できる。
+  - Tags: 自由なラベル。24文字まで。例: 日常使い、贈り物。
+  - Details: メーカーのほか、種類に合った項目が出る（ペンなら太さ、マスキングテープなら幅）。
+  - Notes: 自由に書けるメモ。
+- 登録後に直すには: アイテムを開き、右上のメニューから「編集」。
+- シール: 写真を登録したアイテムは、背景を切り抜いたシールになる。Owned のものは、トップ画面のシールケースに最大20個まで並ぶ。シールの形（「切り抜き」「切手」「角丸」「楕円」）と白フチの太さは、編集画面の「シールを調整」で変えられる。
+- 件数: 無料では1日15件まで（Owned・Wish・Archive の合計）。bunlog Pro では上限がない。
+
+## 用語表（アプリの画面に出ている、この言語の表記。左が日本語、右がこの言語）
+事実のメモに出てくる語が左にあれば、右の表記をそのまま使う。「」でくくった画面のラベルは必ず右の表記にする。
+
+- Deco → Deco
+- Proでできること → What You Get with Pro
+- Proで利用できます → Available with Pro
+- Proを利用中です → Pro is active
+- bunlog Pro → bunlog Pro
+- bunlog Proを見る → See bunlog Pro
+- bunlogに追加 → Add to bunlog
+- bunlogに送りました → Sent to bunlog
+- bunlogに送れませんでした → Couldn't send to bunlog
+- あとで → Later
+- お気に入り → Favorite
+- お気に入りとお気に入りフィルター → Favorites and favorites filter
+- お気に入りのみ → Favorites only
+- お気に入りシール → Favorite sticker
+- お知らせ → Notice
+- このテーマを削除 → Delete This Theme
+- このテーマを削除しますか？ → Delete this theme?
+- この購入を削除 → Delete this purchase
+- この購入を削除しますか？ → Delete this purchase?
+- すべて → All
+- すべてのデータを削除 → Delete All Data
+- すべてのデータを削除しますか？ → Delete all data?
+- すべて削除 → Delete All
+- すべて表示 → Show All
+- その他 → Other
+- はさみ・カッター → Scissors & cutters
+- もう一度試す → Try Again
+- もっと見る → Show More
+- アイテムを一日何件でも登録可能 → Add unlimited items each day
+- アイテムを無制限に登録 → Unlimited Items
+- アイテムを追加 → Add item
+- アイテムを選ぶ → Choose items
+- アイテムピン → Item Pins
+- アイテムピンを削除 → Delete item pin
+- アイテムピンを編集 → Edit Item Pins
+- アカウント → Account
+- アカウントを削除 → Delete account
+- アカウントを削除しますか？ → Delete your account?
+- アクリル → Acrylic
+- アプリについて → About
+- アルコール → Alcohol
+- インク → Ink
+- インクの色 → Ink color
+- エマルジョン → Emulsion
+- エラー → Error
+- オイルパステル → Oil pastel
+- オレンジ → Orange
+- カプセル → Capsule
+- カメラで撮る → Take a photo
+- ガッシュ → Gouache
+- キャプション（任意） → Caption (optional)
+- キャンセル → Cancel
+- ギンガム → Gingham
+- クレヨン → Crayon
+- クレヨン・パステル → Crayons & Pastels
+- グリッドで見る → View as Grid
+- ゲルインク → Gel ink
+- コメント → Note
+- コメントを削除 → Delete comment
+- コメントを削除できませんでした。 → Couldn't delete the comment.
+- コメントを送信 → Post comment
+- コメントを送信できませんでした。 → Couldn't post the comment.
+- サイズ → Size
+- サインアウト → Sign out
+- サインアウトに失敗しました。 → Couldn't sign out.
+- サインイン → Sign in
+- サインインに失敗しました。 → Couldn't sign in.
+- サブスクリプションを管理 → Manage Subscription
+- サムネイル → Thumbnails
+- サラサ 0.5 → Sarasa 0.5
+- シアン → Cyan
+- システム → System
+- シャープペンシル → Mechanical pencil
+- シールに使用中 → Used for the sticker
+- シールの調整 → Sticker settings
+- シールを調整 → Adjust sticker
+- シールケース → Sticker case
+- シールケースに出さない → Keep out of the sticker case
+- シールケースの背景に写真を利用 → Use a photo as the sticker case background
+- シール・ステッカー → Stickers & Seals
+- スケジュール → Planner
+- スタンプ → Stamps
+- スタンプインク → Stamp ink
+- ストライプ → Stripes
+- スパム → Spam
+- ゼブラ → Zebra
+- ソフトパステル → Soft pastel
+- タイトル → Title
+- タイトル・コメント → Title or notes
+- タイトル（昇順） → Title (A–Z)
+- タイトル（降順） → Title (Z–A)
+- タグ → Tag
+- タグはまだありません。 → No tags yet.
+- タグを追加 → Add Tag
+- ダーク → Dark
+- チゼルチップ → Chisel tip
+- チューブ → Tube
+- テスト写真 → Test photo
+- テーマ → Theme
+- テーマの編集 → Edit Theme
+- デコを追加 → Add Deco
+- デコレーション → Decoration
+- デフォルトの通貨 → Default Currency
+- データ → Data
+- データを開けませんでした → Couldn't open your data
+- データ削除 → Data Deletion
+- トリミング → Crop
+- トリミング範囲 → Crop Area
+- トリミング範囲の角 → Crop Corner
+- トリミング範囲の辺 → Crop Edge
+- ドラッグして範囲を調整 → Drag to resize
+- ニックネーム → Nickname
+- ノート・手帳 → Notebooks & planners
+- ハガキ・ポストカード → Postcard
+- パステル → Pastel
+- ピンク → Pink
+- ブロック → Block
+- ブロックしますか？ → Block this person?
+- ブロックできませんでした。 → Couldn't block.
+- ブロック一覧 → Blocked
+- プライバシーポリシー → Privacy Policy
+- プラスチック → Plastic
+- プリセット → Presets
+- ペン → Pens
+- ペン先 → Tip
+- ペン先1 → Tip 1
+- ペン先2 → Tip 2
+- ペーパー・便箋 → Paper & letter sets
+- ホログラム（大粒） → Hologram (Large Flakes)
+- ホログラム（虹） → Hologram (Rainbow)
+- ポストカード → Postcards
+- マイテーマ → My Themes
+- マスキングテープ → Washi tape
+- マーカー → Markers
+- メタリック → Metallic
+- メモ帳 → Notepads
+- メーカー・作家 → Brand / Maker
+- ライト → Light
+- ラメ → Glitter
+- リセット → Reset
+- ロック中 → Locked
+- 一時利用不可 → Temporarily Unavailable
+- 万年筆 → Fountain pens
+- 不適切な内容 → Inappropriate Content
+- 並べ替え → Sort
+- 中 → Medium
+- 丸筆 → Round
+- 予定 → Planned
+- 予定の金額 → Estimated Amount
+- 予定は出費に集計されません。 → Planned purchases are not included in spending.
+- 事務用品・その他 → Office & other
+- 今日の無料登録枠を使い切りました → You've used today's free additions
+- 付箋 → Sticky notes
+- 任意 → Freeform
+- 使ったアイテム → Items used
+- 使ったアイテムから外す → Remove from items used
+- 例: 〇〇文具店、ネット通販 → e.g. Local stationery shop, online store
+- 保存 → Save
+- 傾き → Tilt
+- 元画像 → Original
+- 共有 → Share
+- 再試行 → Try again
+- 写真 → Photo
+- 写真から抽出 → Extract from photo
+- 写真なし → No photo
+- 写真なしで追加します。 → It will be added without a photo.
+- 写真の位置をリセット → Reset photo position
+- 写真を削除 → Delete Photo
+- 写真を変える → Change photo
+- 写真を外す → Remove photo
+- 写真を探しています… → Looking for a photo…
+- 写真を背景にする → Use a Photo as Background
+- 写真を読み込めませんでした。 → Couldn't load the photo.
+- 写真を選ぶ → Choose a photo
+- 出費には集計されません。 → Not included in spending totals.
+- 切り抜き → Cutout
+- 切手 → Stamp
+- 利用ルールに同意 → Agree to the rules
+- 利用中 → Active
+- 利用制限中 → Restricted
+- 削除 → Delete
+- 削除してトリミング → Crop and Remove
+- 削除しますか？ → Delete this?
+- 前の期間 → Previous period
+- 効果なし → No Effect
+- 取り下げ → Unpublish
+- 取り下げできませんでした。 → Couldn't unpublish.
+- 受け付けました。 → Received.
+- 号数 → Size number
+- 同意を記録できませんでした。 → Couldn't record your agreement.
+- 同期 → Sync
+- 名刺 → Business card
+- 名前 → Name
+- 名前を読めない項目 → Item with an unreadable name
+- 名前・メーカー → Name or brand
+- 名前・メーカー・種類 → Name, brand, or type
+- 名前（昇順） → Name (A–Z)
+- 名前（降順） → Name (Z–A)
+- 固形 → Pan
+- 変換する → Convert
+- 変換中 → Converting
+- 変換前 → Original
+- 変換後 → Converted
+- 外観 → Appearance
+- 大 → Large
+- 太さ → Tip size
+- 太字 → Broad Tip
+- 完了 → Done
+- 容量 → Capacity
+- 封筒 → Envelopes
+- 小 → Small
+- 左に90°回転 → Rotate 90° Left
+- 幅 → Width
+- 平筆 → Flat
+- 形 → Shape
+- 形状 → Form
+- 所有タイプ → Ownership
+- 手動で追加 → Add manually
+- 投稿 → Post
+- 投稿できませんでした → Couldn't post
+- 投稿には写真が1枚以上必要です。 → A post needs at least one photo.
+- 投稿を取り下げますか？ → Unpublish this post?
+- 抽出できる色がありませんでした。 → No colors could be extracted.
+- 抽出候補 → Suggested colors
+- 支払った金額 → Amount paid
+- 新しいテーマ → New Theme
+- 方眼 → Grid
+- 日付 → Date
+- 日付（古い順） → Date (oldest)
+- 日付（新しい順） → Date (newest)
+- 明日登録する → Add Tomorrow
+- 星 → Stars
+- 最近使ったアイテム → Recently Used Items
+- 未サインイン → Not Signed In
+- 未設定 → Not Set
+- 染料 → Dye
+- 検索をクリア → Clear search
+- 楕円 → Oval
+- 横罫 → Ruled
+- 次の期間 → Next period
+- 正方形 → Square
+- 水彩 → Watercolor
+- 水性 → Water-based
+- 水玉 → Dots
+- 決定 → Done
+- 油彩 → Oil
+- 油性 → Oil-based
+- 消しゴム → Eraser
+- 消せない → Permanent
+- 消せる → Erasable
+- 溶剤 → Solvent
+- 無地 → Plain
+- 画材 → Art supplies
+- 登録 → Add
+- 登録日（古い順） → Date added (oldest)
+- 登録日（新しい順） → Date added (newest)
+- 白 → White
+- 白フチ → White border
+- 砂消し → Sand (for ink)
+- 破棄する → Discard
+- 硬さ → Hardness
+- 確認できません → Unable to Check
+- 種類 → Category
+- 穂の形 → Brush shape
+- 筆 → Brushes
+- 筆記具 → Writing
+- 紙類 → Paper
+- 紫 → Purple
+- 細字 → Fine Tip
+- 絞り込み → Filter
+- 絵の具 → Paints
+- 絵の具の種類 → Paint type
+- 緑 → Green
+- 編集 → Edit
+- 練りゴム → Kneaded
+- 縦横比 → Aspect Ratio
+- 罫線 → Lined
+- 自分の投稿 → My posts
+- 色 → Color
+- 色で見る → View by Color
+- 色を編集 → Edit color
+- 色材 → Colorant
+- 芯のタイプ → Core type
+- 芯の太さ → Lead size
+- 芯の硬さ → Lead hardness
+- 蛍光 → Fluorescent
+- 表示内容 → Display
+- 角丸 → Rounded
+- 解除 → Unblock
+- 該当するアイテムがありません。 → No items match.
+- 詳しく見る → Learn More
+- 読み込み中… → Loading…
+- 買った店・メモ（任意） → Shop or note (optional)
+- 買った日 → Purchase date
+- 購入に失敗しました。 → Couldn't complete the purchase.
+- 購入の編集 → Edit purchase
+- 購入を確認できませんでした。 → Your purchase could not be verified.
+- 購入を追加 → Add purchase
+- 購入履歴 → Purchase history
+- 購入情報を追加 → Add Purchase Details
+- 購入日（古い順） → Purchase date (oldest)
+- 購入日（新しい順） → Purchase date (newest)
+- 購入済み → Purchased
+- 赤 → Red
+- 追加 → Add
+- 通信に失敗しました。 → Connection failed.
+- 通報 → Report
+- 通報を送信できませんでした。 → Couldn't send the report.
+- 通常 → Standard
+- 通貨 → Currency
+- 通貨の変換 → Convert Currency
+- 連絡先 → Contact
+- 適用 → Apply
+- 適用中 → Applied
+- 金額 → Amount
+- 金額はそのまま → Keep Amount
+- 鉛筆 → Pencils
+- 閉じる → Close
+- 電動用 → For electric erasers
+- 青 → Blue
+- 顔料 → Pigment
+- 高さ → Height
+- 黄 → Yellow
+- 黒 → Black
+- 黒鉛 → Graphite
+
+## 枠（この id をキーにした JSON を返す）
+- "title"（文字列）: このガイドの題。もくじ・h1・title に使う。単独で読み切れる形。18字以内
+- "summary"（文字列）: 題の下の一言。もくじと description にも使う。このガイドでわかること。1〜2文、45字前後
+- "steps"（文字列の配列（ちょうど 4 個））: 手順 (1)〜(4)。1つ1文か2文
+- "h2_fields"（文字列）: 節の見出し: あとから足せる項目
+- "fields"（文字列の配列（ちょうど 7 個））: Name / Colors / Collection / Purchases / Tags / Details / Notes の順に、それぞれの説明。項目名を **Name** のように先頭に置く
+- "p_edit"（文字列）: 登録後に直す方法。1文
+- "h2_sticker"（文字列）: 節の見出し: シールについて
+- "p_sticker"（文字列）: シールの事実すべて。3〜4文
+- "h2_limit"（文字列）: 節の見出し: 登録できる件数
+- "p_limit"（文字列）: 件数の事実。bunlog Pro へのリンクは [bunlog Pro](guide:pro) と書く。2文
+- "cap_items"（文字列）: 画面の画像のキャプション（代替テキストにも使う）: Items の一覧。右上の＋から登録を始める。20字前後
+- "cap_item-form"（文字列）: 画面の画像のキャプション（代替テキストにも使う）: 登録画面。20字前後
+- "cap_item-detail"（文字列）: 画面の画像のキャプション（代替テキストにも使う）: 保存したアイテムの詳細。20字前後
+
+## 返し方
+JSON オブジェクト1つだけを返す。キーは上の id すべて。前置き、説明、コードフェンスは付けない。

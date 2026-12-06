@@ -1,0 +1,4 @@
+=== index ===
+User Guide for the bunlog stationery app. Browse 8 guides on adding items, Share Sheet, spending, decos, finding items by color, and iCloud sync.
+=== privacy-policy ===
+Privacy Policy: bunlog collects no personal information, stores data on your device and in iCloud, and uses no advertising or analytics modules.

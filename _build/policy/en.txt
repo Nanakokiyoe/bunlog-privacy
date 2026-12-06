@@ -1,0 +1,64 @@
+=== 0 ===
+<h1>Privacy Policy</h1>
+
+<p>Think Pink (Japan) (hereinafter referred to as the "Operator") establishes this Privacy Policy (hereinafter referred to as this "Policy") as set forth below regarding the handling of user information in the stationery recording app "bunlog" (hereinafter referred to as the "Service") provided by the Operator.</p>
+=== 1 ===
+<h2>1. Personal Information</h2>
+<p>"Personal Information" refers to "personal information" as defined in the Act on the Protection of Personal Information of Japan, and means information relating to a living individual which can identify a specific individual by the descriptions, etc. contained in such information (including information that can be easily collated with other information and thereby identify a specific individual).</p>
+=== 2 ===
+<h2>2. Collection of Personal Information</h2>
+<p>The Service does not have a member registration feature and does not collect Personal Information such as name, email address, or password.</p>
+=== 3 ===
+<h2>3. Use of the Camera and Photo Library</h2>
+<p>The Service accesses the camera and photo library on the user's device in the following features to record photos of stationery and sample works:</p>
+<ul>
+  <li>Feature for taking photos</li>
+  <li>Feature for selecting images from the photo library</li>
+  <li>Feature for image cutout (crop)</li>
+  <li>Feature for saving created images to the photo library</li>
+</ul>
+<p>Access to these is limited to when the user uses each feature, and permission can be revoked at any time in the device's "Settings" app.</p>
+=== 4 ===
+<h2>4. Adding via the Share Sheet</h2>
+<p>When adding stationery by selecting the Service from the Share Sheet of another app such as Safari, the Service <strong>connects directly from the device to the website of that page</strong> and retrieves the page and images in order to extract the product photo and title from the shared web page. At this time, as with standard web browsing, information such as the connecting IP address and device language settings is sent to that website. The handling of the obtained information is governed by the policies of the operator of that website.</p>
+<p>Retrieved photos are saved after removing additional information such as location information, and the URL of the shared source page is recorded as information for the added stationery. As with other records, these are stored as described in "5. Data Storage Location" below.</p>
+=== 5 ===
+<h2>5. Data Storage Location</h2>
+<p>Data recorded in the Service, such as photos, stationery information, sample works, purchase records (including amounts and notes), and tags, is stored on the user's device.</p>
+<p>In addition, if the user is signed in to iCloud on the device, in order to carry over data between devices using the same Apple Account, this data is stored in <strong>the user's own private area</strong> of iCloud (CloudKit) provided by Apple Inc. and synced. Certain settings are likewise synced between devices via iCloud.</p>
+<p>Data stored in iCloud is managed in accordance with the Privacy Policy of Apple Inc., and <strong>the Operator cannot view or obtain this data</strong>. Furthermore, data is not transmitted to any server independently operated by the Operator.</p>
+<p>If you do not wish to sync to iCloud, you can go to your name → "iCloud" in the device's "Settings" app and turn off the Service.</p>
+=== 6 ===
+<h2>6. Purchase of Paid Plans</h2>
+<p>The Service offers an annual subscription, "bunlog Pro". Purchases, payments, and cancellations are processed through Apple's App Store, and the Operator does not receive payment information such as credit card numbers. In order to provide paid features, the Service only verifies purchase status through the App Store.</p>
+<p>You can check or cancel your subscription from the Subscriptions screen under Apple Account in the device's "Settings" app.</p>
+=== 7 ===
+<h2>7. Provision of Information to Third Parties</h2>
+<p>The Service does not use any external information collection modules such as advertising services, analytics tools, or crash reporting tools. The Operator does not provide user information to third parties.</p>
+<p>When a user sends images or other content to another app using the Share feature, the handling of such content at the destination is governed by the policies of the destination service.</p>
+=== 8 ===
+<h2>8. Deletion of Data</h2>
+<p>When data is deleted within the Service, that data is deleted from the device as well as from other devices synced via iCloud and from iCloud itself.</p>
+<p>Uninstalling this app deletes data on the device, but <strong>data synced to iCloud remains in iCloud</strong>. If you wish to delete all data, please select Delete All Data from the Service's settings screen before uninstalling. Records such as stationery, sample works, and photos will be deleted from both the device and iCloud. Please note that certain settings are not deleted by this operation, so please delete them individually from each screen as needed.</p>
+=== 9 ===
+<h2>9. Policy Regarding Children</h2>
+<p>The Service does not collect Personal Information from any users, including children, regardless of age. As stated above, recorded data is stored only on the user's device and in the user's own iCloud.</p>
+=== 10 ===
+<h2>10. Changes to This Policy</h2>
+<p>The contents of this Policy may be changed without prior notice in accordance with changes in laws and regulations or the addition of features to the Service. The revised contents shall take effect at the time they are posted on this page.</p>
+=== 11 ===
+<h2>11. Contact Information</h2>
+<p>For inquiries regarding this Policy, please contact us at the following:</p>
+<p>
+  App Name: bunlog<br>
+  Operator: Think Pink (Japan)<br>
+  Email Address: <a href="mailto:support@think-pink.net">support@think-pink.net</a>
+</p>
+=== 12 ===
+<p>Established: November 8, 2026</p>
+=== notice ===
+This translation is provided for reference purposes only; in the event of any discrepancy in content, the [Japanese version](ja) shall prevail.
+=== toc_label ===
+Contents
+=== desc ===
+Privacy Policy for the stationery recording app bunlog, explaining that no personal information is collected and that recorded data is stored only on the user's device and in the user's own iCloud.

@@ -1,0 +1,26 @@
+{
+ "title": "iCloud Sync & Data",
+ "summary": "How iCloud syncing works and where your data is saved.",
+ "p_intro": "There's no sign-up or membership for bunlog. Your data is saved on your device and in your own iCloud.",
+ "h2_synced": "What gets synced",
+ "p_synced1": "Your items, decos, their photos, purchase history, and tags are synced. If your iPhone and iPad use iCloud with the same Apple Account, no setup is needed. Photos use your iCloud storage.",
+ "p_synced2": "You can check if your data is synced under **Sync** in **Account**.",
+ "h2_local": "Settings that don't sync",
+ "p_local": "What's shown in your sticker case and its background photo, how your favorite sticker shines, your chosen theme, list thumbnail style, and your default currency aren't synced. You can choose these separately on each device.",
+ "h2_signedout": "When you're not signed in to iCloud",
+ "p_signedout": "When you're not signed in to iCloud, your data is saved only on that device. If you sign in later, syncing starts.",
+ "h2_trouble": "What to check if changes aren't showing up",
+ "trouble": [
+  "Check that both devices are signed in to the same Apple Account.",
+  "On your iPhone or iPad, open **Settings**, tap your name at the top, go to **iCloud**, and make sure bunlog is turned on.",
+  "Make sure you're connected to a network and leave the app open for a little while, since syncing can take a bit of time."
+ ],
+ "h2_stop": "Stopping sync or deleting data",
+ "stop": [
+  "To stop syncing: On your iPhone or iPad, open **Settings**, tap your name, go to **iCloud**, and turn bunlog off.",
+  "To delete your data: Tap **Delete All Data** in **Account**. Your items, decos, and photos will be deleted from this device and iCloud, and from your other devices too. This can't be undone, though your bunlog Pro purchase will remain."
+ ],
+ "p_policy": "You can read about how your data is handled in our [Privacy Policy](privacy).",
+ "cap_account": "The **Account** screen",
+ "cap_account-data": "Where to find **Sync** and **Delete All Data**"
+}

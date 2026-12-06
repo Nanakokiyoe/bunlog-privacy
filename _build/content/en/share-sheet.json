@@ -1,0 +1,29 @@
+{
+ "title": "Add via Share Sheet",
+ "summary": "How to add items to bunlog straight from Safari or other apps while keeping the page open.",
+ "p_intro": "You can add products straight to bunlog from Safari or other apps without leaving the page.",
+ "steps": [
+  "Open a product page in Safari, tap the **Share** button, and choose bunlog. If you don't see bunlog, swipe left on the app icons and add it from **Other** at the far right.",
+  "Check the loaded **Photo**, **Name**, **Category**, **Status**, and **Amount**. If anything needs changing, you can edit it right here.",
+  "Tap **Add** to return to the page. You can keep sending the next item right away.",
+  "The next time you open bunlog, everything you sent is added together."
+ ],
+ "step2_sub": [
+  "Up to 6 photo candidates are pulled from the page. If none are found, you can still add the item without a photo.",
+  "**Name** is filled in with the page title.",
+  "If the page shows a price, it goes into **Amount**. You can change it or leave it blank."
+ ],
+ "h2_notes": "Good to know",
+ "notes": [
+  "**Status** starts out as **Wish**. From the second time on, it defaults to whatever you chose last.",
+  "If you enter an **Amount**, it's recorded as a planned purchase for **Wish**, or as bought that day for **Owned** and **Archive**. If you leave it blank, no purchase record is saved.",
+  "The page URL is saved in **Notes**.",
+  "Items added from the share sheet don't have colors yet. If you want to save them, add them later on the edit screen in the app.",
+  "You can also send items from the Photos app or any other app that can share images.",
+  "On the free plan, you can add up to 15 items a day. Any extras are added the next day or later when you open bunlog."
+ ],
+ "cap_share-sheet-1": "Choosing bunlog in Safari's share sheet",
+ "cap_share-sheet-2": "Checking **Photo**, **Name**, **Category**, **Status**, and **Amount**",
+ "cap_share-sheet-3": "Confirmation shown after sending",
+ "cap_items-wish": "Added to **Wish** when you open bunlog"
+}

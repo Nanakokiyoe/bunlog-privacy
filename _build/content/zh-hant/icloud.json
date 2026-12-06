@@ -1,0 +1,26 @@
+{
+ "title": "iCloud 同步與資料儲存位置",
+ "summary": "說明 bunlog 的資料儲存位置與 iCloud 同步內容，以及沒同步到或想刪除資料時的做法。",
+ "p_intro": "bunlog 不需要註冊會員。資料會儲存在自己的裝置和自己的 iCloud 裡。",
+ "h2_synced": "會同步的資料",
+ "p_synced1": "會同步的項目包含物品、Deco、它們的照片、購買紀錄和標籤。只要 iPhone 和 iPad 使用同一個 Apple Account 並開啟 iCloud，就不需要額外設定。照片會佔用 iCloud 的容量。",
+ "p_synced2": "想確認有沒有成功同步，可以在 **Account** 的 **同步** 查看。",
+ "h2_local": "不會同步的設定",
+ "p_local": "貼紙盒顯示的內容與背景照片、最愛貼紙的光澤效果、選用的主題、列表的縮圖類型和預設貨幣不會同步。這些項目可以依每台裝置分別設定。",
+ "h2_signedout": "沒有登入 iCloud 時的資料儲存",
+ "p_signedout": "如果沒有登入 iCloud，資料只會儲存在這台裝置裡。之後再登入，就會開始同步。",
+ "h2_trouble": "資料沒有同步時可以確認的事",
+ "trouble": [
+  "確認兩台裝置是否都登入了同一個 Apple Account。",
+  "打開 iPhone 或 iPad 的 **設定**，依序點選最上方自己的名字 → **iCloud**，確認 bunlog 是否已開啟。",
+  "連上網路後，讓 App 保持開啟一段時間（同步有時會需要一點時間）。"
+ ],
+ "h2_stop": "停止同步與刪除資料",
+ "stop": [
+  "停止同步：打開 iPhone 或 iPad 的 **設定**，依序點選自己的名字 → **iCloud**，將 bunlog 關閉。",
+  "刪除資料：點選 **Account** 的 **刪除所有資料**。物品、Deco 和照片都會從這台裝置與 iCloud 刪除，其他裝置上的資料也會一起消失，而且無法復原。已購買的 bunlog Pro 會繼續保留。"
+ ],
+ "p_policy": "關於資料的處理方式，請參考[隱私權政策](privacy)。",
+ "cap_account": "bunlog 的 **Account** 畫面",
+ "cap_account-data": "**同步** 與 **刪除所有資料** 的位置"
+}

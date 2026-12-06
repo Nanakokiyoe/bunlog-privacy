@@ -1,0 +1,18 @@
+{
+ "title": "Find items by color",
+ "summary": "Find items by the colors you've saved. Browse on the color wheel or filter the list.",
+ "h2_wheel": "Browse the color wheel",
+ "wheel_steps": [
+  "Open **Items** and tap the button in the top right to switch to the color wheel.",
+  "Your saved colors appear as dots. Hue goes around the circle, darker toward the center and lighter toward the outside.",
+  "Move the clear circle (the lens) with your finger, and items with colors inside it will appear below. Tap an item to open it."
+ ],
+ "p_wheel": "You can also switch between **Owned**, **Wish**, and **Archive** at the top on the color wheel. Switching to **Wish** shows you which colors the items you want lean toward.",
+ "h2_filter": "Filter by color",
+ "p_filter": "In the list view, you can pick a color from **Filter** in the bottom bar. Choose from 10 colors: red, orange, yellow, green, cyan, blue, purple, pink, white, and black.",
+ "h2_empty": "No dots on the color wheel?",
+ "p_empty": "Only items with saved colors appear on the color wheel. On the edit screen, go to **Colors** and add colors using **Extract from photo** or **Add manually**. Items added via [Share](guide:share-sheet) don't have colors at first.",
+ "cap_items-colors": "The color wheel and lens",
+ "cap_items-filter": "Color options in **Filter**",
+ "cap_item-edit": "**Colors** on the edit screen"
+}

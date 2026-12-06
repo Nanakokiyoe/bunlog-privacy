@@ -1,0 +1,29 @@
+{
+ "title": "Purchases and spending",
+ "summary": "Keep track of what you buy and see how much you spend.",
+ "h2_record": "Record your purchases",
+ "record": [
+  "When adding a new item, you can record one purchase along with it under **Add Purchase Details** in **Purchases**.",
+  "After an item is added, open it, go to **Purchase history** from the top-right menu, and tap **Add purchase**."
+ ],
+ "p_record": "For each purchase, you can record the **Purchase date**, **Amount** and **Currency**, quantity, and a note such as the shop. For **Amount**, enter the total you paid that time, not the price of a single item. If you buy the same item again, add a new entry each time.",
+ "h2_plan": "Save what you plan to buy",
+ "p_plan1": "Set **Status** to **Planned** to put in an estimated amount for something you haven't bought yet. Items in **Wish** start out as **Planned**.",
+ "p_plan2": "Once you buy it, open the item and switch the **Planned** entry to **Purchased**. Today's date is filled in for **Purchase date**, and items in **Wish** move to **Owned**.",
+ "h2_money": "See your spending in **Money**",
+ "money_steps": [
+  "Open **Money** from the home screen.",
+  "Choose **month** or **year** at the top, and tap the arrows to move to the previous or next month or year.",
+  "You'll see the total for that period, a chart, a breakdown by **Category**, and your **Purchase history**."
+ ],
+ "money_notes": [
+  "Purchases still set to **Planned** aren't included in your spending total.",
+  "Purchases for items moved to **Archive** stay in the total.",
+  "Amounts in different currencies, such as yen and dollars, aren't added together. When you have two or more currencies, you can choose which one to view next to the total.",
+  "You can change the currency for future purchases under **Default Currency** in **Account**."
+ ],
+ "cap_item-purchases": "The **Purchase history** screen",
+ "cap_purchase-form": "Purchase entry: **Purchase date**, **Amount**, and quantity",
+ "cap_money-month": "Monthly spending in **Money**",
+ "cap_money-year": "Yearly total and **Category** breakdown in **Money**"
+}
