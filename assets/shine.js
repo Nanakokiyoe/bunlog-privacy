@@ -11,7 +11,6 @@
   var MAX_SIDE = 384;      // 1枚あたりの描画解像度の上限（px）
   var GL_SIDE = 512;       // 共有する WebGL canvas の大きさ
   var FRAME_MS = 1000 / 30; // 30fps で足りる
-  var CYCLE = 24;          // 光り方がひと回りする秒数
 
   var VERT = 'attribute vec2 p; varying vec2 v; void main(){ v = vec2(p.x * 0.5 + 0.5, 0.5 - p.y * 0.5); gl_Position = vec4(p, 0.0, 1.0); }';
 
@@ -212,7 +211,8 @@
     canvas.setAttribute('aria-hidden', 'true');
     var item = {
       img: img, canvas: canvas, ctx: canvas.getContext('2d'),
-      aspect: nw / nh, seed: 0.37 + index * 1.91, offset: (+img.getAttribute('data-shine') || 0) * (CYCLE / 3) + index * 1.3,
+      aspect: nw / nh, seed: 0.37 + index * 1.91, offset: index * 5.3,
+      kind: (+img.getAttribute('data-shine') || 0) % 3, // 0: 大粒, 1: 虹, 2: ラメ。シールごとに固定
       visible: false, drawn: false, w: 0, h: 0, scale: 1
     };
     gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
@@ -239,21 +239,12 @@
     item.scale = Math.max(0.4, cssH / 80); // アプリと同じく、高さ 80pt を基準に粒の大きさを保つ
   }
 
-  function ease(x) { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); }
-  // 大粒 → 虹 → ラメ を順にめぐる。前の材質が消えきってから次を出す（2種類を重ねると別物に見える）。
-  var FADE = 1; // 出る・消えるにかける秒数
-  function weights(t) {
-    var third = CYCLE / 3, p = ((t % CYCLE) + CYCLE) % CYCLE, out = [0, 0, 0];
-    var i = Math.min(2, Math.floor(p / third)), local = p - i * third;
-    out[i] = Math.min(ease(local / FADE), ease((third - local) / FADE));
-    return out;
-  }
-
   function draw(item, t) {
     var tt = t + item.offset, w = item.w, h = item.h;
     // 光の向き。行って戻る揺れを重ねて、同じ光り方が続かないようにする。
     var angle = 1.25 * Math.sin(tt * 0.62) + 0.7 * Math.sin(tt * 0.23 + 1.3) + 0.35 * Math.sin(tt * 1.1 + 0.4);
-    var mix = weights(tt);
+    var mix = [0, 0, 0];
+    mix[item.kind] = 1;
     gl.viewport(0, 0, w, h);
     gl.scissor(0, 0, w, h);
     gl.clear(gl.COLOR_BUFFER_BIT);
