@@ -10,6 +10,8 @@
 :root {
   color-scheme: light dark;
   --u: 28px;
+  /* 面に貼った紙やシールの影。縁のすぐ下にだけ落とす */
+  --stuck-shadow: drop-shadow(0 1px 1px rgba(60, 42, 34, 0.30)) drop-shadow(0 2px 3px rgba(60, 42, 34, 0.14));
   --cols: 36;
   --fs: 16px;
   --fs-s: 14px;
@@ -316,7 +318,7 @@ b, strong { font-weight: 700; }
 }
 
 /* ---------- シール（飾り。文字がないので傾けてよい） ---------- */
-.sticker { position: absolute; z-index: 3; height: auto; filter: drop-shadow(0 4px 6px var(--shadow)); pointer-events: none; }
+.sticker { position: absolute; z-index: 3; height: auto; filter: var(--stuck-shadow); pointer-events: none; }
 img.sticker.shined { visibility: hidden; }
 
 /* ---------- トップ: ヒーロー ---------- */
@@ -368,7 +370,19 @@ img.sticker.shined { visibility: hidden; }
 .duo .phone { position: absolute; }
 .duo .back { left: 0; top: var(--u); }
 .duo .front { --pw: 8; --ph: 13; left: calc(8 * var(--u)); top: calc(8 * var(--u)); z-index: 1; }
-.duo .memo { position: absolute; z-index: 4; left: var(--u); top: calc(16 * var(--u)); margin: 0; }
+.duo .memo {
+  --w: 9;
+  position: absolute; z-index: 4; left: calc(3.5 * var(--u)); top: calc(14 * var(--u)); margin: 0;
+  aspect-ratio: 720 / 390;
+  display: grid; place-content: center;
+  padding: 0 calc(1.5 * var(--u));
+  background: url("/assets/img/memo-wreath.webp") center / 100% 100% no-repeat;
+  color: var(--note-ink);
+  border-radius: 0;
+  box-shadow: none;
+  /* 面に貼った紙。影は縁のすぐ下にだけ落とす */
+  filter: var(--stuck-shadow);
+}
 .solo { --w: 10; width: calc(var(--w) * var(--u)); padding-top: var(--u); }
 .feature:not(.flip) .solo { margin-left: calc(4 * var(--u)); }
 .solo .phone { --pw: 10; --ph: 21; }
@@ -580,7 +594,8 @@ td.yes { color: var(--accent); font-weight: 700; }
   .duo { --w: 12; height: calc(19 * var(--u)); }
   .duo .back { --pw: 8; --ph: 17; }
   .duo .front { --pw: 7; --ph: 10; left: calc(5 * var(--u)); top: calc(9 * var(--u)); }
-  .feature .duo .memo { --w: 6; left: 0; top: calc(15 * var(--u)); font-size: 12px; text-align: center; }
+  .feature .duo .memo { --w: 8; left: var(--u); top: calc(14 * var(--u)); font-size: 12px; padding: 0 var(--u); }
+  .feature .duo .memo:lang(en) { font-size: 11px; letter-spacing: 0; }
   .solo { --w: 9; }
   .solo .phone { --pw: 9; --ph: 19; }
   .feature:not(.flip) .duo, .feature.flip .duo, .feature:not(.flip) .solo { margin-left: auto; }
